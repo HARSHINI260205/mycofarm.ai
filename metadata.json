@@ -1,0 +1,6 @@
+{
+  "name": "MYCOFORM AI",
+  "description": "AI-driven generative design and multi-objective optimization workbench for mycelium-based acoustic architectural panels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
